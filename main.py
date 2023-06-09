@@ -2,6 +2,8 @@ import PySimpleGUI as sg
 import cv2
 from Vision import Vision
 
+import utils.transport
+import utils.session
 # HSV values
 max_value = 255
 max_value_H = 360
